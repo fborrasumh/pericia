@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "Si usas este software, cítalo con estos metadatos."
-title: "Pericia"
+title: "PericIA"
+abstract: "Crea un curso completo con IA a partir de un tema y una audiencia: índice editable, contenido sin referencias inventadas, preguntas de autoevaluación basadas en cada sección y validadas por código, proyectos prácticos, y exportación a LiaScript, Moodle (GIFT), Word y HTML."
 type: software
 authors:
   - family-names: "Borrás Rocher"
@@ -8,8 +9,15 @@ authors:
     affiliation: "Universidad Miguel Hernández de Elche"
     orcid: "https://orcid.org/0000-0002-5519-4573"
 doi: "10.5281/zenodo.21423187"
-version: "1.0.0"
-date-released: "2026-07-18"
+version: "2.0.0"
+date-released: "2026-09-29"
 url: "https://fborrasumh.github.io/pericia/"
 repository-code: "https://github.com/fborrasumh/pericia"
 license: MIT
+keywords:
+  - "diseño instruccional"
+  - "cursos en línea"
+  - "LiaScript"
+  - "Moodle"
+  - "evaluación"
+  - "inteligencia artificial"
